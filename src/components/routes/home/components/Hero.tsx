@@ -24,7 +24,7 @@ const Hero: React.FC<Props> = props => {
             layout='responsive'
             width={240}
             height={320}
-            src='/images/profile-photo-bw.jpg'
+            src='/images/profile-photo.jpg'
             alt='almer tampus'
             placeholder='blur'
             blurDataURL='/images/profile-photo.jpg'

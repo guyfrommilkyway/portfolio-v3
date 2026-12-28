@@ -5,7 +5,7 @@ const META = {
   // open graph meta tags
   ogTitle: 'Almer Tampus | Frontend Software Engineer',
   ogDescription: DESCRIPTION,
-  ogImage: `https://almertampus.space/_next/image?url=%2Fimages%2Fprofile-photo-bw.jpg&w=1920&q=75`,
+  ogImage: `https://almertampus.space/_next/image?url=%2Fimages%2Fprofile-photo.jpg&w=1920&q=75`,
   ogImageAlt: 'Almer Tampus',
   ogUrl: 'https://almertampus.space',
   ogType: 'website',
@@ -18,7 +18,7 @@ const META = {
   twitterCreator: '@guyfrommilkyway',
   twitterTitle: 'Almer Tampus | Frontend Software Engineer',
   twitterDescription: DESCRIPTION,
-  twitterImage: `https://almertampus.space/_next/image?url=%2Fimages%2Fprofile-photo-bw.jpg&w=1920&q=75`,
+  twitterImage: `https://almertampus.space/_next/image?url=%2Fimages%2Fprofile-photo.jpg&w=1920&q=75`,
   twitterUrl: 'https://almertampus.space',
 
   // other meta tags
